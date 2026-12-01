@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dollop Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <h1>Dollop Adventure</h1>
+      <div class="stats">
+        <span>Stars: <strong id="score">0</strong>/6</span>
+        <span>Lives: <strong id="lives">3</strong></span>
+      </div>
+    </header>
+
+    <canvas id="game" width="960" height="540" aria-label="Platform game"></canvas>
+
+    <div class="controls">
+      <button id="left" aria-label="Move left">◀</button>
+      <button id="jump" aria-label="Jump">▲</button>
+      <button id="right" aria-label="Move right">▶</button>
+    </div>
+
+    <p class="instructions">Move with <kbd>A</kbd>/<kbd>D</kbd> or <kbd>←</kbd>/<kbd>→</kbd>. Jump with <kbd>W</kbd>, <kbd>↑</kbd>, or <kbd>Space</kbd>.</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
